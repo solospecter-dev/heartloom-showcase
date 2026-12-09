@@ -4,6 +4,8 @@ Selected source files from **HEARTLOOM — The Fractured Kingdom**, a top-down d
 story campaign that I am building solo in **Unity 2022.3 LTS (URP) with C#**. The full project (about 180 scripts,
 31,000 lines) is in a private repository; these files show how I approach gameplay systems, tools and architecture.
 
+**▶ Play the Windows build free on itch.io: [solospecter.itch.io/heartloom](https://solospecter.itch.io/heartloom)**
+
 The files are shown as-is from the project. They reference other game types, so they will not compile on their own.
 
 ## The files
